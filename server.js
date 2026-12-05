@@ -100,7 +100,7 @@ io.on("connection", socket => {
 
 app.get("/health", (_req, res) => res.json({ ok: true, rooms: rooms.size }));
 
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 5000;
 server.listen(PORT, "0.0.0.0", () => {
   console.log(`Undead Outpost room server listening on ${PORT}`);
 });
