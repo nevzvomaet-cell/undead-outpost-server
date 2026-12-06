@@ -1,4 +1,3 @@
-const express = require("express");
 const http = require("http");
 const { Server } = require("socket.io");
 
@@ -104,3 +103,4 @@ const PORT = process.env.PORT || 5000;
 server.listen(PORT, "0.0.0.0", () => {
   console.log(`Undead Outpost room server listening on ${PORT}`);
 });
+    
